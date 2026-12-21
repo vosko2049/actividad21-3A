@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <rect width="800" height="400" fill="#14532d"/>
+  <path d="M0 340 L220 140 L380 280 L520 120 L800 340 Z" fill="#ffffff" opacity="0.9"/>
+  <text x="400" y="80" font-family="sans-serif" font-size="40" font-weight="bold" fill="#ffffff" text-anchor="middle">Ruta bosque</text>
+</svg>

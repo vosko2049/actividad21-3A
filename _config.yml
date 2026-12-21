@@ -1,0 +1,99 @@
+# Sendas Libres - club de senderismo (ejercicio 3A, tema Chirpy)
+theme: jekyll-theme-chirpy
+lang: es
+timezone: Europe/Madrid
+
+title: Sendas Libres
+tagline: Club de senderismo
+description: >-
+  Crónicas de las rutas de Sendas Libres: costa, bosque y montaña,
+  una salida cada fin de semana.
+url: "https://actividad21-3a.netlify.app"
+baseurl: ""
+
+github:
+  username: vosko2049
+twitter:
+  username: Vosko_2049
+social:
+  name: Bosco Pérez Sañudo
+  email: boscopsanudo@gmail.com
+  links:
+    - https://github.com/vosko2049
+    - https://twitter.com/Vosko_2049
+
+avatar: /assets/img/avatar.svg
+theme_mode: light
+toc: true
+comments:
+  provider:
+paginate: 10
+
+kramdown:
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: highlight
+    span:
+      line_numbers: false
+    block:
+      line_numbers: true
+      start_line: 1
+
+collections:
+  tabs:
+    output: true
+    sort_by: order
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      comments: true
+      toc: true
+      permalink: /posts/:title/
+  - scope:
+      path: _drafts
+    values:
+      comments: false
+  - scope:
+      path: ""
+      type: tabs
+    values:
+      layout: page
+      permalink: /:title/
+
+sass:
+  style: compressed
+
+compress_html:
+  clippings: all
+  comments: all
+  endings: all
+  profile: false
+  blanklines: false
+  ignore:
+    envs: [development]
+
+exclude:
+  - "*.gem"
+  - "*.gemspec"
+  - docs
+  - tools
+  - README.md
+  - LICENSE
+  - purgecss.js
+  - "*.config.js"
+  - "package*.json"
+  - vendor
+  - node_modules
+
+jekyll-archives:
+  enabled: [categories, tags]
+  layouts:
+    category: category
+    tag: tag
+  permalinks:
+    tag: /tags/:name/
+    category: /categories/:name/
