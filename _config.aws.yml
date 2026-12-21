@@ -2,6 +2,6 @@
 # El enunciado pide AWS Amplify sin Git (subida manual del ZIP de _site),
 # pero Amplify esta bloqueado por los permisos de alumno, asi que el sitio
 # compilado se publica en un bucket S3 con alojamiento web estatico.
-url: "http://iaw-actividad21-3b-perez-bosco.s3-website-us-east-1.amazonaws.com"
+url: "http://iaw-actividad-3b-perez-bosco.s3-website-us-east-1.amazonaws.com"
 baseurl: ""
 destination: _site

@@ -21,13 +21,13 @@ ZIP de `_site` a un entorno `staging`. Amplify está bloqueado por los
 permisos de alumno, así que se publica el sitio compilado en un bucket S3
 con alojamiento web estático:
 
-- **Bucket:** `iaw-actividad21-3b-perez-bosco`
-- **URL:** http://iaw-actividad21-3b-perez-bosco.s3-website-us-east-1.amazonaws.com
+- **Bucket:** `iaw-actividad-3b-perez-bosco`
+- **URL:** http://iaw-actividad-3b-perez-bosco.s3-website-us-east-1.amazonaws.com
 
 Compilar y subir:
 
 ```bash
 bundle install
 bundle exec jekyll build --config _config.yml,_config.aws.yml
-aws s3 sync _site/ s3://iaw-actividad21-3b-perez-bosco --delete
+aws s3 sync _site/ s3://iaw-actividad-3b-perez-bosco --delete
 ```
